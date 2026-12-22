@@ -7,7 +7,7 @@ end
 
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
-local libraryUrl = "https://raw.githubusercontent.com/D3f4ultscript/CrypticUI/main/obsidian.lua"
+local libraryUrl = "https://raw.githubusercontent.com/D3f4ultscript/Obsidian-UI/main/Obsidian_UI.lua"
 
 local success, Library = pcall(function()
     return loadstring(game:HttpGet(libraryUrl))()
